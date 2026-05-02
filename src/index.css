@@ -1,3 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+*:focus,
+*:focus-visible,
+button:focus,
+button:focus-visible,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;  
+  box-shadow: none !important; 
+  border: none !important;  
+}
+
+
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -6,6 +27,14 @@
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
   background-color: #242424;
+  --primary: #394188;
+  --secondary: #DBDEFF;
+  --error: #E70909;
+  --success: #077707;
+  --gray: #E8E8EB;
+  --darkGray:#5f5858e4;
+  --bg: #000000;
+
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -23,9 +52,7 @@ a:hover {
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
+
   min-width: 320px;
   min-height: 100vh;
 }
@@ -58,6 +85,16 @@ button:focus-visible {
   :root {
     color: #213547;
     background-color: #ffffff;
+    --primary: #394188;
+    --primary-hover: #3d479b;
+    --secondary: #DBDEFF;
+    --error: #f01212;
+    --error-hover: #fb1212;
+    --success: #077707;
+    --gray: #E8E8EB;
+    --bg: #ffffff;
+    --darkGray:#5f5858e4;
+
   }
   a:hover {
     color: #747bff;
