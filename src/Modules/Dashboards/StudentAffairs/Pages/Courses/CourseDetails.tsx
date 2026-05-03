@@ -28,10 +28,17 @@ const CourseDetails = () => {
     <>
       <DetailsLayout
         PageName="Courses"
+<<<<<<< HEAD
         title={profile.course.courseName}
         isAdmin={false}
         tableTitle="Enrolled Courses"
         tableData={profile.enrolledStudents}
+=======
+        title={profile.courseNameEn}
+        isAdmin={false}
+        tableTitle="Enrolled Courses"
+        tableData={profile.students}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
         tableColumns={[
           { id: "studentID", label: "Student ID" },
           { id: "studentName", label: "Student Name" },
@@ -39,6 +46,7 @@ const CourseDetails = () => {
         ]}
       >
         <Grid container spacing={3}>
+<<<<<<< HEAD
           <InfoField label="Course ID" value={profile.course.courseID} />
           <InfoField
             label="Credits Hours"
@@ -47,6 +55,13 @@ const CourseDetails = () => {
           <InfoField label="Level" value={profile.course.level} isGpa />
           <InfoField label="Course Type" value={profile.course.courseType} />
           <InfoField label="Semester" value={profile.course.semester} />
+=======
+          <InfoField label="Course ID" value={profile.courseID} />
+          <InfoField
+            label="Credits Hours"
+            value={profile.creditHours}
+          />
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
         </Grid>
       </DetailsLayout>
     </>

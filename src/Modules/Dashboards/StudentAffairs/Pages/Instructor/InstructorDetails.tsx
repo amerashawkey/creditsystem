@@ -31,7 +31,11 @@ const InstructorDetails = () => {
     <>
       <DetailsLayout
         PageName="Instructors"
+<<<<<<< HEAD
         title={instructor.name}
+=======
+        title={instructor.nameEn}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
         isAdmin={false}
         tableTitle="Assigned Courses"
         tableData={instructor.coursesList || []}

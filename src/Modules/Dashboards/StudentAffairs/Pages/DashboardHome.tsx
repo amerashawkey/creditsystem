@@ -26,9 +26,15 @@ import {
 
 const DashboardHome = () => {
   const [stats, setStats] = useState({
+<<<<<<< HEAD
     students: 0,
     professors: 0,
     courses: 0,
+=======
+    totalStudents: 0,
+    totalInstructors: 0,
+    totalCourses: 0,
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
   });
   const [recentStudents, setRecentStudents] = useState<IStudent[]>([]);
 
@@ -52,7 +58,11 @@ const DashboardHome = () => {
 
   return (
     <Box sx={{ p: 3, backgroundColor: "#f9fafb", minHeight: "100vh" }}>
+<<<<<<< HEAD
       <Typography variant="h5" sx={{ fontWeight: "bold", mb: 0.5 }}>
+=======
+      <Typography variant="h5" sx={{ fontWeight: "bold", mb: 2 ,color:"var(--primary)", fontSize: "1.8rem"}}>
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
         Dashboard
       </Typography>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 4 }}>
@@ -62,23 +72,41 @@ const DashboardHome = () => {
       <Grid container spacing={3} sx={{ mb: 4 }}>
         <Grid size={{ xs: 12, sm: 6, md: 4 }}>
           <SharedCard
+<<<<<<< HEAD
             icon={<SchoolIcon sx={{ fontSize: 40, color: "#5d5fef" }} />}
             title="Total Students"
             value={stats.students}
+=======
+            icon={<SchoolIcon sx={{ fontSize: 40, color: "var(--primary)" }} />}
+            title="Total Students"
+            value={stats.totalStudents}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
           />
         </Grid>
         <Grid size={{ xs: 12, sm: 6, md: 4 }}>
           <SharedCard
+<<<<<<< HEAD
             icon={<PersonIcon sx={{ fontSize: 40, color: "#5d5fef" }} />}
             title="Total Professors"
             value={stats.professors}
+=======
+            icon={<PersonIcon sx={{ fontSize: 40, color: "var(--primary)" }} />}
+            title="Total Professors"
+            value={stats.totalInstructors}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
           />
         </Grid>
         <Grid size={{ xs: 12, sm: 6, md: 4 }}>
           <SharedCard
+<<<<<<< HEAD
             icon={<MenuBookIcon sx={{ fontSize: 40, color: "#5d5fef" }} />}
             title="Total Courses"
             value={stats.courses}
+=======
+            icon={<MenuBookIcon sx={{ fontSize: 40, color: "var(--primary)" }} />}
+            title="Total Courses"
+            value={stats.totalCourses}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
           />
         </Grid>
       </Grid>
@@ -176,7 +204,11 @@ const DashboardHome = () => {
 
               <Button
                 component={Link}
+<<<<<<< HEAD
                 to={`${basePath}/professors`}
+=======
+                to={`${basePath}/instructors`}
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
                 fullWidth
                 variant="contained"
                 startIcon={<SchoolIcon />}

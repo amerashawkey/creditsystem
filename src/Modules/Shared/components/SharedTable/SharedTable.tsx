@@ -49,7 +49,11 @@ const SharedTable = <T extends Record<string, any>>({
       }}
     >
       <Table>
+<<<<<<< HEAD
         <TableHead sx={{ backgroundColor: "#f9fafb" }}>
+=======
+        <TableHead sx={{ backgroundColor: "#eff2fe" }}>
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
           <TableRow>
             {columns.map((column) => (
               <TableCell
