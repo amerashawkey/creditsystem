@@ -1,10 +1,15 @@
 
 
 import {type IDashboardStats, type IRecentStudentResponse } from "../../Modules/Shared/Interfaces";
+<<<<<<< HEAD
+=======
+import axiosInstance from "../AxiosInstance";
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
 // import axiosInstance from "../AxiosInstance";
 
 export const getDashboardStats = async ():Promise<IDashboardStats> => {
 
+<<<<<<< HEAD
   return {
     students: 50,
     professors: 11,
@@ -12,6 +17,11 @@ export const getDashboardStats = async ():Promise<IDashboardStats> => {
   };
   // const res = await axiosInstance.get("/dashboard-stats");
   // return res.data;
+=======
+
+  const res = await axiosInstance.get("student-affairs/dashboard-stats");
+  return res.data;
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
 };
 export const getResentStudent = async ():Promise<IRecentStudentResponse> => {
 

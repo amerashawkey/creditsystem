@@ -7,9 +7,14 @@ import {  type ICourse, type IApiResponse,  type IFullCourseProfile} from "../..
 
 export const addCourse = async (courseData: Partial<ICourse>): Promise<IApiResponse> => {
   try {
+<<<<<<< HEAD
     await axiosInstance.post(`/student-affairs/courses`, courseData);
     return { success: true };
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
+=======
+    await axiosInstance.post(`/student-affairs/courses/`, courseData);
+    return { success: true };
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
   } catch (error) {
     console.log("Mock Add Course:", courseData);
     return { success: true }; 
@@ -28,6 +33,7 @@ export const deleteCourse = async (courseId: string | number): Promise<IApiRespo
 };
 export const getCourseProfile = async (courseId: string | number): Promise<IFullCourseProfile> => {
   try {
+<<<<<<< HEAD
     const res = await axiosInstance.get(`/student-affairs/course-profile/${courseId}`);
     return res.data; 
   } catch (error) {
@@ -45,11 +51,26 @@ export const getCourseProfile = async (courseId: string | number): Promise<IFull
         { studentID: "1", studentName: "Ramy", status: "Registered", StudentYear: "1st" },
         { studentID: "2", studentName: "Alaa", status: "Registered", StudentYear: "2st" },
         { studentID: "3", studentName: "Ragia Farid", status: "Registered", StudentYear: "3st" },
+=======
+    const res = await axiosInstance.get(`student-affairs/course-enrollments/${courseId}`);
+    return res.data; 
+  } catch (error) {
+    return {
+
+        courseID: "CSC305", 
+        courseNameEn: "Database System", 
+        creditHours: 3, 
+      students: [
+        { studentID: "1", studentName: "Ramy", status: "Registered" },
+        { studentID: "2", studentName: "Alaa", status: "Registered" },
+        { studentID: "3", studentName: "Ragia Farid", status: "Registered" },
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
       ]
     };
   }
 };
 
+<<<<<<< HEAD
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export const getCourses = async (year?: string, semester?: string): Promise<ICourse[]> => {
   try {
@@ -59,6 +80,25 @@ export const getCourses = async (year?: string, semester?: string): Promise<ICou
     return [
       { courseID: "CSC301", courseName: "Algorithms", creditsHours: 4, status: "Enrolled" ,semester: "Semester 2", level: "300", courseType: "Core"},
       { courseID: "CSC305", courseName: "Database System", creditsHours: 3, status: "Enrolled",semester: "Semester 2", level: "300", courseType: "Core" }
+=======
+export const getCourses = async (year?: string, semester?: string): Promise<ICourse[]> => {
+  try {
+    const res = await axiosInstance.get(`student-affairs/view-courses`, {
+      params: { 
+        level: year || undefined, 
+        semester: semester || undefined 
+      },
+    });
+    return res.data;
+  } catch (error) {
+    return [
+      { courseID: "CSC301", courseNameEn: "Algorithms", creditHours: 4 ,semester: " 2", level: "3", courseType: "Core"},
+      { courseID: "CSC305", courseNameEn: "Database System", creditHours: 3,semester: " 2", level: "3", courseType: "Core" },
+      { courseID: "CSC304", courseNameEn: "Software", creditHours: 3,semester: " 2", level: "1", courseType: "Core" },
+      { courseID: "CSC307", courseNameEn: "embedded system", creditHours: 12,semester: " 1", level: "1", courseType: "Core" },
+      { courseID: "CSC307", courseNameEn: "embedded system", creditHours: 12,semester: " 2", level: "1", courseType: "Core" },
+      { courseID: "CSC307", courseNameEn: "embedded system", creditHours: 12,semester: " 1", level: "3", courseType: "Core" },
+>>>>>>> 7fc169e6d25222755d5e61888d3fb0d7869dd4b9
     ];
   }
 };

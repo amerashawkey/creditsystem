@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 // import { Stack, TextField, Button, Typography, Divider, Link } from "@mui/material";
 // import { useForm } from 'react-hook-form';
@@ -109,6 +110,11 @@
 //   );
 // }
 import { Stack, TextField, Button, Typography, Divider, Link, InputAdornment, IconButton, CircularProgress } from "@mui/material";
+=======
+ HEAD
+
+import { Stack, TextField, Button, Typography, Divider, Link } from "@mui/material";
+>>>>>>> 70fd126f931b4040e72e2f8939f02e9ca582c364
 import { useForm } from 'react-hook-form';
 import axios from 'axios';
 import { Link as RouterLink, useNavigate } from "react-router-dom";
@@ -126,9 +132,16 @@ export default function Login() {
   const navigate = useNavigate();
   const [showPassword, setShowPassword] = useState(false);
 
+<<<<<<< HEAD
   const onsubmit = async (data: any) => {
     // إظهار رسالة تحميل فوراً
     const toastId = toast.loading("Verifying your credentials... Please wait.");
+=======
+
+let onsubmit = async (data: any) => {
+  try {
+    let response = await axios.post('https://credithourssystemw.premiumasp.net/api/Auth/login', data);
+>>>>>>> 70fd126f931b4040e72e2f8939f02e9ca582c364
     
     try {
       let response = await axios.post('https://credithourssystemw.premiumasp.net/api/Auth/login', data);
@@ -272,3 +285,5 @@ export default function Login() {
     </Stack>
   );
 }
+
+ 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import "./App";
 import AuthLayout from "./Modules/Shared/components/AuthLayout/AuthLayout";
@@ -120,3 +121,5 @@ function App() {
 }
 
 export default App;
+=======
+>>>>>>> 70fd126f931b4040e72e2f8939f02e9ca582c364

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 import {
   AppBar,
@@ -246,3 +247,5 @@ const Navebar = ({ toggleSidebar }: NavebarProps) => {
 };
 
 export default Navebar;
+=======
+>>>>>>> 70fd126f931b4040e72e2f8939f02e9ca582c364
